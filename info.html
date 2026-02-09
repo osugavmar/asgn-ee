@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+    
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+	body{
+		background-color:blanchedalmond;
+	}
+	
+	
+header {
+        display: flex;
+        justify-content: flex-end;
+	background-color:blanchedalmond;
+        height: 100px;
+        margin-bottom: 10px;
+        margin-bottom: 10px; 
+	grid-area: header;
+    }     
+    
+nav {
+        background-color:blanchedalmond;
+        margin-bottom: 10px; 
+		grid-area: nav;
+	font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+    }
+    
+main {
+        background-color:blanchedalmond;
+        margin-bottom: 10px; 
+		grid-area: main;
+    } 
+    
+article {
+       background-color:blanchedalmond;
+        margin-bottom: 10px; 
+		grid-area: article;
+	width: 500px;
+	height: 800px;
+
+    }
+	section {
+		
+		grid-area: section;
+	}
+    
+footer {
+       background-color:palevioletred;
+		grid-area: footer;
+	color: white;
+    }    
+    
+p {
+	font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	
+        font-size: 110%;
+        line-height: 125%
+    } 
+blockquote {
+        font-size: 133%;
+        line-height: 143%;
+    }    
+    
+h2 {
+        font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	color: palevioletred;
+    }
+    
+h6 {
+        font-size: 105%;
+    }
+    
+.topnav {
+  overflow: hidden;
+  background-color:palevioletred;
+} 
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.topnav a:hover {
+  background-color:plum;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: mediumpurple;
+  color: white;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+    
+
+@media screen and (min-width:784px){ 
+	#wrapper {
+	display: grid;
+grid-template-areas: 
+'header header header header'
+'nav nav nav nav'
+'main main article article'
+'main main section section'
+'footer footer footer footer' ;
+}
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+<header><img src="links/logo.svg" width="100%" height="100%" /></header>
+<nav class="topnav" id="myTopnav">
+  <a href="index.html">Home</a>
+  <a href="history.html">About</a>
+  <a href="info.html" class="active">Information</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+    </nav>
+    
+<main>
+         
+   <a href="https://designtraveler.wordpress.com/2018/11/26/ed-fella-drawing-to-conclusion/"><h2>GSM-– Graphic Design and Typography</h2>
+	</a>
+    <p>The article on Ed Fella explores how his early education under a Bauhaus-inspired curriculum and experiences copying art in museums shaped his identity as both a designer and an artist. It highlights how Fella rejected strict modernist formulas, instead forging what he later called a “No-Style Style,” influenced by vernacular lettering and experimental approaches rather than commercial norms. Choosing to stay in Detroit rather than pursue traditional art school opportunities, he developed a distinctive voice that resisted conventions while blending artistic and design traditions in his work.</p>
+
+     <a href="https://eyeondesign.aiga.org/ed-fellas-flyers-blur-the-lines-between-design-and-art//"><h2>Eye on design</h2></a>
+    <p>The article about Ed Fella’s flyers highlights how his work challenged conventional graphic design by blending art and communication in ways that felt alive, personal, and unpredictable. Rather than using tidy grids and standardized typefaces, Fella’s posters for underground music and poetry events in Detroit were expressive, hand-crafted, and full of visual surprises. His approach didn’t just sell events—it conveyed mood, personality, and urgency. Because Fella taught at the Cranbrook Academy of Art for decades, his influence spread through generations of designers who were encouraged to break rules, experiment, and trust intuition. The article shows that Fella’s work blurs the line between design and art not for shock’s sake but to expand what design can mean, reminding us that communication and creative expression are deeply connected.</p>
+<a href="https://www.gsmmagazine.co/ed-fella-graphic-design-typography/"><h2>Design Traveler</h2></a>
+																		 
+    <p>The article about Ed Fella presents him as a major figure who changed how people think about graphic design and typography. Rather than following strict rules of legibility and commercial design, Fella’s work used hand-drawn letters, unexpected layouts, and expressive forms that felt more like visual art than traditional advertising. His posters and type experiments blurred the line between art and communication, inspiring many designers to embrace playfulness, personal expression, and experimentation. By teaching and creating outside mainstream design norms, Fella helped expand the idea of what typography can be, making the process as important as the message. His influence shows that design is not just about clarity, but also about feeling, personality, and creative freedom.</p>
+    </main>
+	
+<article>
+   <img src="Links/ede.jpg" width="100%"/>
+	<figcaption><em>Fig.5 - Ed Fella’s B for Bunch is a playful, hand-drawn typographic work that celebrates imperfection and expressive design.</em></figcaption>
+    </article>
+    <section>
+		<h2>Video about Ed Fella</h2>
+	<iframe width="500" height="315" src="https://www.youtube.com/embed/DdZPV69mFAY?si=xlSeRqO0AT7Qmk03" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></section>
+<footer>
+    <h6><em>Gavin Marshall</em></h6>
+    </footer>
+
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+</html>

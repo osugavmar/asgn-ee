@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<style>
+    
+#wrapper {
+min-width: 375px;
+max-width: 1000px;
+margin-left: auto;
+margin-right: auto;    
+}
+	body{
+		background-color:blanchedalmond;
+	}
+	
+
+header {
+        display: flex;
+        justify-content: flex-end;
+	background-color:blanchedalmond;
+        height: 100px;
+        margin-bottom: 10px;
+        margin-bottom: 10px; 
+	grid-area: header;
+    }     
+    
+nav {
+        background-color:blanchedalmond;
+        margin-bottom: 10px; 
+		grid-area: nav;
+	font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+    }
+    
+main {
+        background-color:blanchedalmond;
+        margin-bottom: 10px; 
+		grid-area: main;
+    } 
+	
+    
+article {
+       background-color:blanchedalmond;
+        margin-bottom: 10px; 
+		grid-area: article;
+	width: 500px;
+	height: 1000px;
+
+    }
+	section {
+		background-color: ;
+		grid-area: section;
+	}
+    
+footer {
+       background-color:palevioletred;
+		grid-area: footer;
+	color: white;
+
+    }    
+    
+p {
+	font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	
+        font-size: 110%;
+        line-height: 125%
+    } 
+blockquote {
+        font-size: 133%;
+        line-height: 143%;
+    }    
+    
+h2 {
+        font-family:Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+	color: palevioletred;
+    }
+    
+h6 {
+        font-size: 105%;
+    }
+    
+.topnav {
+  overflow: hidden;
+  background-color:palevioletred;
+} 
+
+.topnav a {
+  float: left;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+
+	
+	
+.topnav a:hover {
+  background-color:plum;
+  color: black;
+}
+
+.topnav a.active {
+  background-color: mediumpurple;
+  color: white;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav a:not(:first-child) {display: none;}
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 784px) { 
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+  }
+}
+    
+
+@media screen and (min-width:784px){ 
+	#wrapper {
+	display: grid;
+grid-template-areas: 
+'header header header header'
+'nav nav nav nav'
+'main main article article'
+'main main section section'
+'footer footer footer footer' ;
+}
+</style>
+</head>
+<body>
+
+<div id="wrapper">
+<header><img src="links/logo.svg" width="100%" height="100%"/></header>
+<nav class="topnav" id="myTopnav">
+  <a href="index.html">Home</a>
+  <a href="history.html" class="active">About</a>
+  <a href="info.html">information</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+	  <i class="fa fa-bars"></i>
+  </a>
+    </nav>
+<main>
+         <h2>Who is Ed Fella?</h2>
+    <p>Ed Fella is an American graphic designer whose work has quietly reshaped the way many designers think about typography, visual communication, and the relationship between art and design. Born in 1938 in Detroit, Michigan, Fella grew up surrounded by the industrial and cultural energy of the city, which would later inform his curious and experimental approach to design. Although he did not follow a conventional path into the design world, his influence has become foundational to contemporary graphic design education and practice.</p>
+
+    
+    <p>Fella’s early career began in the commercial world. After studying at Wayne State University, he worked first as a commercial artist and later as a freelance designer. During this time he created posters, advertisements, and other printed materials. What set his work apart, even early on, was his willingness to push boundaries. Instead of adhering strictly to the clean, rational rules of modernist graphic design that dominated the mid-20th century, Fella embraced eccentricity, hand-drawn type, and a playful spirit. His posters often looked like drawings more than typeset pieces, with warped letters, unconventional layouts, and unexpected compositions.</p>
+
+    <p>In the 1980s, Fella began teaching at the Cranbrook Academy of Art in Michigan, where he would spend much of his career shaping new generations of designers. At Cranbrook, his influence expanded beyond his own work; he encouraged students to explore personal expression, to question established norms, and to use typography as a tool of creativity rather than just communication. Through his teaching and his own practice, he helped open the door for postmodern approaches in graphic design.</p>
+
+  
+    <p>Fella’s work is celebrated for its originality and expressive quality. Many of his posters and printed pieces have been exhibited in museums around the United States, including the Museum of Modern Art in New York. Today, designers and students study his work not just for its aesthetic boldness, but for what it represents: a challenge to tradition and an invitation to see graphic design as an art form with limitless possibilities. Ed Fella remains an enduring figure whose unconventional vision continues to inspire creativity across the design world.</p> 
+    </main>
+
+<article>
+   <img src="Links/edb.jpg" width="80%" height="40%"/>
+	<figcaption><em>Fig.2 - Ed Fella’s Short Work in Due Time highlights his expressive, hand-drawn typography and experimental design style.</em></figcaption>
+	<img src="Links/edc.jpg" width="90%" height="20%"/>
+	<figcaption><em>Fig.3 - Fella in his 20’s working in advertising</em></figcaption>
+	<img src="Links/edd.jpg" width="50%" height="30%"/>
+	<figcaption><em>Fig.4 - Ed Fella’s Venice poster blends hand-drawn type and collage to capture the city’s character.</em></figcaption>
+    </article>
+<footer>
+    <h6><em>Gavin Marshall</em></h6>
+    </footer>
+</div>
+
+<script>
+function myFunction() {
+  var x = document.getElementById("myTopnav");
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+</script>
+
+</body>
+</html>
